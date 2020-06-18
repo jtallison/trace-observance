@@ -4230,6 +4230,12 @@
   
 
 
+.hidden {
+  /* visibility: hidden; */
+  display: none;
+}
+
+
 /*  Lightboxing  */
 /* Styles the lightbox, removes it from sight and adds the fade-in transition */
 

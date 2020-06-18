@@ -4,6 +4,24 @@
 	Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)
 */
 
+let juneteenth = new Date(Date.parse("2020-06-19T12:00:00"))
+
+function isJuneteenth() {
+  let today = new Date;
+  if (today > juneteenth) {
+    // Yay!
+    document.getElementById("three").classList.remove('hidden');
+  }
+}
+isJuneteenth();
+
+let nameInput =  document.getElementById("name")
+nameInput.onchange = () => {
+  if (nameInput.value == 'admin') {
+    document.getElementById("three").classList.remove('hidden');
+  } 
+}
+
 (function($) {
 
 	skel.breakpoints({
