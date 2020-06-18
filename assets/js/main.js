@@ -11,7 +11,11 @@ function isJuneteenth() {
   if (today > juneteenth) {
     // Yay!
     document.getElementById("three").classList.remove('hidden');
+    walkButton(true);
+    return true;
   }
+  walkButton(false);
+  return false;
 }
 isJuneteenth();
 
@@ -20,6 +24,20 @@ nameInput.onchange = () => {
   if (nameInput.value == 'admin') {
     document.getElementById("three").classList.remove('hidden');
   } 
+}
+
+function walkButton(isjuneteenth) {
+  if(isjuneteenth) {
+    let walkButtons = document.getElementsByClassName('walkButton');
+    for(let i=0;i<walkButtons.length;i++) {
+      walkButtons[i].innerHTML = 'Walk';
+    }
+  } else {
+    let walkButtons = document.getElementsByClassName('walkButton');
+    for(let i=0;i<walkButtons.length;i++) {
+      walkButtons[i].innerHTML = 'Available on Juneteenth';
+    }
+  }
 }
 
 (function($) {
